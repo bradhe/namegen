@@ -11,7 +11,7 @@ func randomString(str []string) string {
 }
 
 func randomSuffix() string {
-	return fmt.Sprintf("%03d", rand.Intn(999))
+	return fmt.Sprintf("%03d", rand.Intn(1000))
 }
 
 func Gen() string {
